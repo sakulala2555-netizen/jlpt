@@ -1,0 +1,420 @@
+[
+  {
+    "id": "N4-G-R0001",
+    "level": "N4",
+    "category": "grammar",
+    "subType": "grammar_choice",
+    "source": "real",
+    "target": "で",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "母が育てたトマト（　）ジュースを作りました。",
+    "hl": "（　）",
+    "hint": "",
+    "opts": [
+      "で",
+      "に",
+      "へ",
+      "や"
+    ],
+    "ans": 0,
+    "exp": ""
+  },
+  {
+    "id": "N4-G-R0002",
+    "level": "N4",
+    "category": "grammar",
+    "subType": "grammar_choice",
+    "source": "real",
+    "target": "に",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "このかばんは軽いから、旅行（　）便利です。",
+    "hl": "（　）",
+    "hint": "",
+    "opts": [
+      "と",
+      "を",
+      "に",
+      "の"
+    ],
+    "ans": 2,
+    "exp": ""
+  },
+  {
+    "id": "N4-G-R0003",
+    "level": "N4",
+    "category": "grammar",
+    "subType": "grammar_choice",
+    "source": "real",
+    "target": "ずつ",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "（教室で）先生「じゃあ、一人（　）じこしょうかいをしてください。」",
+    "hl": "（　）",
+    "hint": "",
+    "opts": [
+      "など",
+      "ずつ",
+      "しか",
+      "も"
+    ],
+    "ans": 1,
+    "exp": ""
+  },
+  {
+    "id": "N4-G-R0004",
+    "level": "N4",
+    "category": "grammar",
+    "subType": "grammar_choice",
+    "source": "real",
+    "target": "でも",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "（料理教室で）先生「今日はだれ（　）かんたんに作れるケーキの作り方を教えます。」",
+    "hl": "（　）",
+    "hint": "",
+    "opts": [
+      "で",
+      "は",
+      "でも",
+      "なら"
+    ],
+    "ans": 2,
+    "exp": ""
+  },
+  {
+    "id": "N4-G-R0005",
+    "level": "N4",
+    "category": "grammar",
+    "subType": "grammar_choice",
+    "source": "real",
+    "target": "いつか",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "いっしょうけんめい勉強して、（　）外国の大学に行きたいです。",
+    "hl": "（　）",
+    "hint": "",
+    "opts": [
+      "すっかり",
+      "たぶん",
+      "やっと",
+      "いつか"
+    ],
+    "ans": 3,
+    "exp": ""
+  },
+  {
+    "id": "N4-G-R0006",
+    "level": "N4",
+    "category": "grammar",
+    "subType": "grammar_choice",
+    "source": "real",
+    "target": "やはり",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "今朝、ねぼうしてしまったので、学校まで走っていったが、（　）ちこくした。",
+    "hl": "（　）",
+    "hint": "",
+    "opts": [
+      "かならず",
+      "ときどき",
+      "そろそろ",
+      "やはり"
+    ],
+    "ans": 3,
+    "exp": ""
+  },
+  {
+    "id": "N4-G-R0007",
+    "level": "N4",
+    "category": "grammar",
+    "subType": "grammar_choice",
+    "source": "real",
+    "target": "そっち",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "（電話で）A「もしもし、これから（　）に行くよ。」\nB「じゃあ、駅に着いたら、電話をください。」",
+    "hl": "（　）",
+    "hint": "",
+    "opts": [
+      "こっち",
+      "そっち",
+      "あっち",
+      "どっち"
+    ],
+    "ans": 1,
+    "exp": ""
+  },
+  {
+    "id": "N4-G-R0008",
+    "level": "N4",
+    "category": "grammar",
+    "subType": "grammar_choice",
+    "source": "real",
+    "target": "早く",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "あしたは朝、会議があるから、（　）家を出ます。",
+    "hl": "（　）",
+    "hint": "",
+    "opts": [
+      "早くて",
+      "早く",
+      "早い",
+      "早いと"
+    ],
+    "ans": 1,
+    "exp": ""
+  },
+  {
+    "id": "N4-G-R0009",
+    "level": "N4",
+    "category": "grammar",
+    "subType": "grammar_choice",
+    "source": "real",
+    "target": "だけれど",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "田中さんは体が大きくてこわそう（　）、本当はこわくありません。",
+    "hl": "（　）",
+    "hint": "",
+    "opts": [
+      "し",
+      "だし",
+      "だけれど",
+      "けれど"
+    ],
+    "ans": 2,
+    "exp": ""
+  },
+  {
+    "id": "N4-G-R0010",
+    "level": "N4",
+    "category": "grammar",
+    "subType": "grammar_choice",
+    "source": "real",
+    "target": "聞く",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "インターネットラジオを（　）ために、パソコンを買いました。",
+    "hl": "（　）",
+    "hint": "",
+    "opts": [
+      "聞きます",
+      "聞こう",
+      "聞く",
+      "聞ける"
+    ],
+    "ans": 2,
+    "exp": ""
+  },
+  {
+    "id": "N4-G-R0011",
+    "level": "N4",
+    "category": "grammar",
+    "subType": "grammar_choice",
+    "source": "real",
+    "target": "して",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "もらったりんごをジャムに（　）食べました。",
+    "hl": "（　）",
+    "hint": "",
+    "opts": [
+      "して",
+      "されて",
+      "なって",
+      "なれて"
+    ],
+    "ans": 0,
+    "exp": ""
+  },
+  {
+    "id": "N4-G-R0012",
+    "level": "N4",
+    "category": "grammar",
+    "subType": "grammar_choice",
+    "source": "real",
+    "target": "会えない",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "最近、私は仕事がいそがしくて、なかなかともだちと（　）。",
+    "hl": "（　）",
+    "hint": "",
+    "opts": [
+      "会える",
+      "会えない",
+      "会う",
+      "会った"
+    ],
+    "ans": 1,
+    "exp": ""
+  },
+  {
+    "id": "N4-G-R0013",
+    "level": "N4",
+    "category": "grammar",
+    "subType": "grammar_choice",
+    "source": "real",
+    "target": "したんです",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "山本「田中さん、元気がありませんね。どう（　）か。」\n田中「ええ、かぜをひきました。」",
+    "hl": "（　）",
+    "hint": "",
+    "opts": [
+      "でしょう",
+      "なります",
+      "します",
+      "したんです"
+    ],
+    "ans": 3,
+    "exp": ""
+  },
+  {
+    "id": "N4-G-R0014",
+    "level": "N4",
+    "category": "grammar",
+    "subType": "grammar_choice",
+    "source": "real",
+    "target": "作るところ",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "こども「ご飯まだ？」\n母「うん。今から（　）だよ。」",
+    "hl": "（　）",
+    "hint": "",
+    "opts": [
+      "作るところ",
+      "作っているところ",
+      "作るとき",
+      "作っているとき"
+    ],
+    "ans": 0,
+    "exp": ""
+  },
+  {
+    "id": "N4-G-R0015",
+    "level": "N4",
+    "category": "grammar",
+    "subType": "grammar_choice",
+    "source": "real",
+    "target": "てつだおうか",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "田中「木村さん、荷物が重そうだね。（　）。」\n木村「ありがとうございます。」",
+    "hl": "（　）",
+    "hint": "",
+    "opts": [
+      "てつだいたいんですか",
+      "てつだってくださいよ",
+      "てつだったよ",
+      "てつだおうか"
+    ],
+    "ans": 3,
+    "exp": ""
+  },
+  {
+    "id": "N4-G-A0001",
+    "level": "N4",
+    "category": "grammar",
+    "subType": "grammar_choice",
+    "source": "ai",
+    "target": "を",
+    "tags": [
+      "舊AI題庫"
+    ],
+    "q": "兄は先月、会社（　）やめました。",
+    "hl": "（　）",
+    "hint": "",
+    "opts": [
+      "を",
+      "に",
+      "が",
+      "で"
+    ],
+    "ans": 0,
+    "exp": "「やめる」為他動詞，辭去公司工作時須用助詞「を」表示受詞，構成「会社をやめました」。"
+  },
+  {
+    "id": "N4-G-A0002",
+    "level": "N4",
+    "category": "grammar",
+    "subType": "grammar_choice",
+    "source": "ai",
+    "target": "で",
+    "tags": [
+      "舊AI題庫"
+    ],
+    "q": "子どもたちは公園（　）楽しそうに遊んでいます。",
+    "hl": "（　）",
+    "hint": "",
+    "opts": [
+      "を",
+      "が",
+      "に",
+      "で"
+    ],
+    "ans": 3,
+    "exp": "助詞「で」用於表示動作進行的場所，故在公園裡玩耍須用「公園で」。"
+  },
+  {
+    "id": "N4-G-A0003",
+    "level": "N4",
+    "category": "grammar",
+    "subType": "grammar_choice",
+    "source": "ai",
+    "target": "だし",
+    "tags": [
+      "舊AI題庫"
+    ],
+    "q": "彼女は歌が上手（　）、ダンスも得意です。",
+    "hl": "（　）",
+    "hint": "",
+    "opts": [
+      "けれど",
+      "のに",
+      "だし",
+      "なのに"
+    ],
+    "ans": 2,
+    "exp": "「～し」用於並列累加多個特徵，な形容詞語幹「上手」須先加「だ」再接「し」，構成「上手だし」。"
+  },
+  {
+    "id": "N4-G-A0004",
+    "level": "N4",
+    "category": "grammar",
+    "subType": "grammar_choice",
+    "source": "ai",
+    "target": "ほうが",
+    "tags": [
+      "舊AI題庫"
+    ],
+    "q": "熱があるから、今日は学校を休む（　）いいと思います。",
+    "hl": "（　）",
+    "hint": "",
+    "opts": [
+      "わけが",
+      "ほうが",
+      "ためが",
+      "ことが"
+    ],
+    "ans": 1,
+    "exp": "「～ほうがいい」用於提出建議，意為「因為發燒了，今天還是向學校請假比較好」。"
+  }
+]

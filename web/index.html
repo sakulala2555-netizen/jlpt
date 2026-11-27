@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#378ADD">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="日検練習">
+<title>日検練習 - JLPT 模組題庫</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="app">
+
+<!-- 首頁 -->
+<div id="home" class="screen active">
+  <div class="logo-row">
+    <div>
+      <div class="logo">日検練習</div>
+      <div class="logo-sub">JLPT 模擬練習 / 模組化題庫</div>
+    </div>
+    <span class="ver-badge" id="ver-badge">載入中…</span>
+  </div>
+
+  <div class="sec-label">レベル / 等級</div>
+  <div class="level-row" id="level-row">
+    <div class="pill" data-lv="N1">N1</div>
+    <div class="pill" data-lv="N2">N2</div>
+    <div class="pill sel" data-lv="N3">N3</div>
+    <div class="pill" data-lv="N4">N4</div>
+    <div class="pill" data-lv="N5">N5</div>
+  </div>
+
+  <div class="sec-label">問題タイプ / 題型</div>
+  <div class="cat-list" id="cat-list">
+    <div class="loading-box">題庫索引載入中…</div>
+  </div>
+
+  <div class="util-row">
+    <div class="util-btn" id="btn-stats">
+      <div class="util-icon">📊</div>
+      <div class="util-jp">成績統計</div>
+      <div class="util-zh">進度統計</div>
+    </div>
+    <div class="util-btn" id="btn-wrong">
+      <div class="util-icon">📝</div>
+      <div class="util-jp">間違いノート</div>
+      <div class="util-zh">錯題本 <span id="wrong-cnt-badge"></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- 單字 / 文法 / 重組 設定頁 -->
+<div id="setup-vgr" class="screen">
+  <div class="topbar">
+    <button class="back-btn" data-go="home">← 戻る</button>
+    <span class="topbar-title" id="setup-title"></span>
+  </div>
+
+  <div id="src-wrap">
+    <div class="sec-label">ソース / 題目來源</div>
+    <div class="src-tabs" id="src-tabs">
+      <div class="src-tab sel" data-src="all"><div class="sj">すべて</div><div class="sz">全部混合</div></div>
+      <div class="src-tab" data-src="real"><div class="sj">本試験</div><div class="sz">真題</div></div>
+      <div class="src-tab" data-src="ai" id="ai-tab"><div class="sj">AI生成</div><div class="sz">AI 模擬題</div></div>
+    </div>
+  </div>
+
+  <div id="tag-wrap" style="display:none;">
+    <div class="sec-label">範囲 / 指定範圍（選填）</div>
+    <div class="tag-chips" id="tag-chips"></div>
+  </div>
+
+  <div class="sec-label">モード / 練習模式</div>
+  <div class="mode-grid" id="mode-grid-vgr">
+    <div class="mode-card sel" data-mode="instant">
+      <div class="mode-icon">⚡</div>
+      <div class="mode-jp">即時フィードバック</div>
+      <div class="mode-zh">即時反饋</div>
+      <div class="mode-desc">選完馬上顯示對錯與詳解</div>
+    </div>
+    <div class="mode-card" data-mode="review">
+      <div class="mode-icon">📋</div>
+      <div class="mode-jp">まとめて確認</div>
+      <div class="mode-zh">全部做完</div>
+      <div class="mode-desc">全部答完一次檢討</div>
+    </div>
+  </div>
+
+  <div class="sec-label">問題数 / 題目數量 <span class="pool-hint" id="pool-hint"></span></div>
+  <div class="count-list" id="count-list">
+    <div class="count-card sel" data-count="10"><div class="cj">10問</div><div class="cz">10 題</div></div>
+    <div class="count-card" data-count="20"><div class="cj">20問</div><div class="cz">20 題</div></div>
+    <div class="count-card" data-count="0"><div class="cj">全問</div><div class="cz">全部題目</div></div>
+  </div>
+
+  <button class="start-btn" id="btn-start-quiz">練習開始 / 開始練習</button>
+</div>
+
+<!-- 閱讀設定頁 -->
+<div id="setup-reading" class="screen">
+  <div class="topbar">
+    <button class="back-btn" data-go="home">← 戻る</button>
+    <span class="topbar-title" id="reading-title">読解 / 閱讀理解</span>
+  </div>
+
+  <div class="sec-label">モード / 練習模式</div>
+  <div class="mode-grid" id="mode-grid-reading">
+    <div class="mode-card sel" data-mode="instant">
+      <div class="mode-icon">⚡</div>
+      <div class="mode-jp">即時フィードバック</div>
+      <div class="mode-zh">即時反饋</div>
+      <div class="mode-desc">選完馬上顯示對錯與詳解</div>
+    </div>
+    <div class="mode-card" data-mode="review">
+      <div class="mode-icon">📋</div>
+      <div class="mode-jp">まとめて確認</div>
+      <div class="mode-zh">全部做完</div>
+      <div class="mode-desc">全部答完一次檢討</div>
+    </div>
+  </div>
+
+  <div class="sec-label">セット / 題組選擇 <span class="pool-hint" id="reading-hint"></span></div>
+  <div class="count-list" id="read-set-list">
+    <div class="count-card sel" data-rset="A"><div class="cj">短文×1 ＋ 中文×1</div><div class="cz">一篇短文 ＋ 一篇中文</div></div>
+    <div class="count-card" data-rset="B"><div class="cj">短文×2 ＋ 長文×1</div><div class="cz">兩篇短文 ＋ 一篇長文</div></div>
+    <div class="count-card" data-rset="C"><div class="cj">短文×3 ＋ 中文×1 ＋ 長文×1</div><div class="cz">三篇短文 ＋ 一篇中文 ＋ 一篇長文</div></div>
+    <div class="count-card" data-rset="ALL"><div class="cj">全文章</div><div class="cz">全部文章</div></div>
+  </div>
+
+  <button class="start-btn" id="btn-start-reading">練習開始 / 開始練習</button>
+</div>
+
+<!-- 作答畫面 -->
+<div id="quiz" class="screen">
+  <div class="quiz-top">
+    <button class="back-btn" data-go="home">✕ 退出</button>
+    <div class="prog-bar"><div class="prog-fill" id="prog"></div></div>
+    <span class="q-num" id="q-num">1/10</span>
+  </div>
+  <div class="q-meta">
+    <span class="q-id" id="q-id"></span>
+    <div class="q-badges">
+      <span class="q-badge" id="q-badge">語彙</span>
+      <span class="q-badge src" id="q-src-badge">真題</span>
+    </div>
+  </div>
+  <div id="passage-wrap" style="display:none;">
+    <div class="passage-label" id="passage-label"></div>
+    <div class="passage" id="passage-text"></div>
+  </div>
+  <div class="q-text" id="q-text"></div>
+  <div id="q-hint-el" class="q-hint" style="display:none;"></div>
+  <div class="options" id="options"></div>
+  <div id="exp-box" class="exp-box" style="display:none;"></div>
+  <div class="quiz-footer">
+    <button class="report-btn" id="btn-report" style="display:none;">🚩 複製題號回報</button>
+  </div>
+  <button class="act-btn hidden" id="act-btn"></button>
+</div>
+
+<!-- 全部作完回顧頁 -->
+<div id="review" class="screen">
+  <div class="topbar"><span class="topbar-title">答案確認 / 答題回顧</span></div>
+  <div id="rev-list"></div>
+  <button class="pri-btn" id="btn-show-result">結果を見る / 查看結果</button>
+</div>
+
+<!-- 結果頁 -->
+<div id="result" class="screen">
+  <div class="result-top">
+    <div class="res-emoji" id="res-emoji"></div>
+    <div class="res-pct" id="res-pct"></div>
+    <div class="res-msg" id="res-msg"></div>
+  </div>
+  <div class="stat-row">
+    <div class="stat-c"><div class="stat-v" id="sv-ok" style="color:#3B6D11;"></div><div class="stat-j">正解</div><div class="stat-z">答對</div></div>
+    <div class="stat-c"><div class="stat-v" id="sv-ng" style="color:#A32D2D;"></div><div class="stat-j">不正解</div><div class="stat-z">答錯</div></div>
+    <div class="stat-c"><div class="stat-v" id="sv-tot"></div><div class="stat-j">合計</div><div class="stat-z">總題數</div></div>
+  </div>
+  <div class="divider"></div>
+  <div class="btn-col">
+    <button class="sec-btn" id="btn-retry">もう一度 / 再練習</button>
+    <button class="pri-btn" data-go="home">ホーム / 首頁</button>
+  </div>
+</div>
+
+<!-- 成績統計 -->
+<div id="stats" class="screen">
+  <div class="topbar">
+    <button class="back-btn" data-go="home">← 戻る</button>
+    <span class="topbar-title">成績統計 / 進度統計</span>
+  </div>
+  <div class="stats-sec">
+    <div class="stats-title">題型別正確率 / 各題型平均正確率</div>
+    <div id="cat-bars"></div>
+  </div>
+  <div class="stats-sec">
+    <div class="stats-title">練習履歴 / 練習記錄</div>
+    <div id="hist-list"></div>
+  </div>
+</div>
+
+<!-- 錯題本 -->
+<div id="wrong" class="screen">
+  <div class="topbar">
+    <button class="back-btn" data-go="home">← 戻る</button>
+    <span class="topbar-title">間違いノート / 錯題本</span>
+    <button class="back-btn primary-outline" id="btn-practice-wrong">練習する ›</button>
+  </div>
+  <div id="wrong-list"></div>
+</div>
+
+</div>
+<script type="module" src="./app.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('./sw.js').catch(() => {});
+}
+</script>
+</body>
+</html>

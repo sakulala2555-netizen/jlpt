@@ -1,0 +1,112 @@
+[
+  {
+    "id": "N4-O-R0001",
+    "level": "N4",
+    "category": "reorder",
+    "subType": "reorder",
+    "source": "real",
+    "target": "",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "れいぞうこに ＿ ＿ ★ ＿ ので、食べました。\n★に入るものは？",
+    "hl": "★",
+    "hint": "",
+    "opts": [
+      "ケーキが",
+      "父が",
+      "買ってきた",
+      "残っていた"
+    ],
+    "ans": 0,
+    "exp": ""
+  },
+  {
+    "id": "N4-O-R0002",
+    "level": "N4",
+    "category": "reorder",
+    "subType": "reorder",
+    "source": "real",
+    "target": "",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "大事な ＿ ＿ ★ ＿ がかかってきた。\n★に入るものは？",
+    "hl": "★",
+    "hint": "",
+    "opts": [
+      "電話",
+      "とちゅう",
+      "話の",
+      "で"
+    ],
+    "ans": 3,
+    "exp": ""
+  },
+  {
+    "id": "N4-O-R0003",
+    "level": "N4",
+    "category": "reorder",
+    "subType": "reorder",
+    "source": "real",
+    "target": "",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "（学校で）先生「ろうかがぬれています。歩く ＿ ＿ ★ ＿ してください。」\n★に入るものは？",
+    "hl": "★",
+    "hint": "",
+    "opts": [
+      "ように",
+      "注意",
+      "ときは",
+      "すべらない"
+    ],
+    "ans": 0,
+    "exp": ""
+  },
+  {
+    "id": "N4-O-R0004",
+    "level": "N4",
+    "category": "reorder",
+    "subType": "reorder",
+    "source": "real",
+    "target": "",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "来週、会社の ＿ ＿ ★ ＿ しました。\n★に入るものは？",
+    "hl": "★",
+    "hint": "",
+    "opts": [
+      "近くに",
+      "する",
+      "ことに",
+      "ひっこしを"
+    ],
+    "ans": 1,
+    "exp": ""
+  },
+  {
+    "id": "N4-O-R0005",
+    "level": "N4",
+    "category": "reorder",
+    "subType": "reorder",
+    "source": "real",
+    "target": "",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "北町に ＿ ＿ ★ ＿ そうです。\n★に入るものは？",
+    "hl": "★",
+    "hint": "",
+    "opts": [
+      "和食のお店は",
+      "「さくら」という",
+      "有名だ",
+      "ある"
+    ],
+    "ans": 0,
+    "exp": ""
+  }
+]

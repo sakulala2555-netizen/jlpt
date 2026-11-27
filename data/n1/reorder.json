@@ -1,0 +1,112 @@
+[
+  {
+    "id": "N1-O-R0001",
+    "level": "N1",
+    "category": "reorder",
+    "subType": "reorder",
+    "source": "real",
+    "target": "",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "寒さに ＿ ＿ ★ ＿ 大事だ。",
+    "hl": "★",
+    "hint": "★に入るものは？",
+    "opts": [
+      "負けない",
+      "体を作る",
+      "ことが",
+      "日々の努力で"
+    ],
+    "ans": 1,
+    "exp": ""
+  },
+  {
+    "id": "N1-O-R0002",
+    "level": "N1",
+    "category": "reorder",
+    "subType": "reorder",
+    "source": "real",
+    "target": "",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "妹は ＿ ＿ ★ ＿ 取り組んでいる。",
+    "hl": "★",
+    "hint": "★に入るものは？",
+    "opts": [
+      "長年",
+      "一生懸命",
+      "研究に",
+      "続けてきた"
+    ],
+    "ans": 1,
+    "exp": ""
+  },
+  {
+    "id": "N1-O-R0003",
+    "level": "N1",
+    "category": "reorder",
+    "subType": "reorder",
+    "source": "real",
+    "target": "",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "彼は ＿ ＿ ★ ＿ あった。",
+    "hl": "★",
+    "hint": "★に入るものは？",
+    "opts": [
+      "言葉も",
+      "感謝の",
+      "尽くせないほどの",
+      "親切で"
+    ],
+    "ans": 2,
+    "exp": ""
+  },
+  {
+    "id": "N1-O-R0004",
+    "level": "N1",
+    "category": "reorder",
+    "subType": "reorder",
+    "source": "real",
+    "target": "",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "今回の事故は ＿ ＿ ★ ＿ である。",
+    "hl": "★",
+    "hint": "★に入るものは？",
+    "opts": [
+      "前代未聞",
+      "と",
+      "言える",
+      "ほどの規模"
+    ],
+    "ans": 2,
+    "exp": ""
+  },
+  {
+    "id": "N1-O-R0005",
+    "level": "N1",
+    "category": "reorder",
+    "subType": "reorder",
+    "source": "real",
+    "target": "",
+    "tags": [
+      "真題庫"
+    ],
+    "q": "この問題を ＿ ＿ ★ ＿ 必要だ。",
+    "hl": "★",
+    "hint": "★に入るものは？",
+    "opts": [
+      "解決",
+      "するには",
+      "一致団結",
+      "が"
+    ],
+    "ans": 2,
+    "exp": ""
+  }
+]

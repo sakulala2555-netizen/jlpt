@@ -1,0 +1,163 @@
+{
+  "version": "20261127-133500",
+  "levels": {
+    "N1": {
+      "vocab": {
+        "real": 25,
+        "ai": 25,
+        "total": 50
+      },
+      "grammar": {
+        "real": 10,
+        "ai": 10,
+        "total": 20
+      },
+      "reorder": {
+        "real": 5,
+        "ai": 0,
+        "total": 5
+      },
+      "reading": {
+        "passages": 5,
+        "questions": 9,
+        "short": 3,
+        "mid": 2,
+        "long": 0
+      },
+      "tags": [
+        "真題庫",
+        "舊AI題庫"
+      ]
+    },
+    "N2": {
+      "vocab": {
+        "real": 32,
+        "ai": 35,
+        "total": 67
+      },
+      "grammar": {
+        "real": 12,
+        "ai": 4,
+        "total": 16
+      },
+      "reorder": {
+        "real": 5,
+        "ai": 1,
+        "total": 6
+      },
+      "reading": {
+        "passages": 15,
+        "questions": 31,
+        "short": 7,
+        "mid": 6,
+        "long": 2
+      },
+      "tags": [
+        "真題庫",
+        "舊AI題庫"
+      ]
+    },
+    "N3": {
+      "vocab": {
+        "real": 303,
+        "ai": 27,
+        "total": 330
+      },
+      "grammar": {
+        "real": 112,
+        "ai": 17,
+        "total": 129
+      },
+      "reorder": {
+        "real": 45,
+        "ai": 2,
+        "total": 47
+      },
+      "reading": {
+        "passages": 72,
+        "questions": 165,
+        "short": 33,
+        "mid": 23,
+        "long": 16
+      },
+      "tags": [
+        "交通",
+        "因果表達",
+        "時間表達",
+        "比較",
+        "真題庫",
+        "第1單元",
+        "職場",
+        "舊AI題庫"
+      ]
+    },
+    "N4": {
+      "vocab": {
+        "real": 35,
+        "ai": 13,
+        "total": 48
+      },
+      "grammar": {
+        "real": 15,
+        "ai": 4,
+        "total": 19
+      },
+      "reorder": {
+        "real": 5,
+        "ai": 0,
+        "total": 5
+      },
+      "reading": {
+        "passages": 5,
+        "questions": 12,
+        "short": 3,
+        "mid": 1,
+        "long": 1
+      },
+      "tags": [
+        "真題庫",
+        "舊AI題庫"
+      ]
+    },
+    "N5": {
+      "vocab": {
+        "real": 155,
+        "ai": 165,
+        "total": 320
+      },
+      "grammar": {
+        "real": 73,
+        "ai": 80,
+        "total": 153
+      },
+      "reorder": {
+        "real": 24,
+        "ai": 28,
+        "total": 52
+      },
+      "reading": {
+        "passages": 33,
+        "questions": 52,
+        "short": 13,
+        "mid": 15,
+        "long": 5
+      },
+      "tags": [
+        "2010-2011年",
+        "2012年12月",
+        "2013年7月",
+        "2021年12月",
+        "AI擴充",
+        "N5文法",
+        "N5重組",
+        "公式問題集",
+        "文字讀音",
+        "文脈填空",
+        "漢字書寫",
+        "真題庫",
+        "舊AI題庫",
+        "近義換句"
+      ]
+    }
+  }
+}
