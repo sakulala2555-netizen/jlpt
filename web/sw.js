@@ -1,4 +1,4 @@
-const CACHE = 'jlpt-bank-v2';
+const CACHE = 'jlpt-bank-v3';
 const APP_SHELL = ['./', './index.html', './style.css', './app.js', './manifest.json'];
 
 self.addEventListener('install', (e) => {
